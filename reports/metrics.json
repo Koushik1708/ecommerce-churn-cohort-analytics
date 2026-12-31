@@ -1,0 +1,56 @@
+{
+  "customers_modeled": 3602,
+  "churn_window_days": 90,
+  "churn_rate": 0.5861,
+  "best_model": "hist_gradient_boosting",
+  "models": {
+    "logistic_regression": {
+      "roc_auc": 0.8478,
+      "pr_auc": 0.8983,
+      "f1": 0.7946,
+      "precision": 0.8135,
+      "recall": 0.7765
+    },
+    "hist_gradient_boosting": {
+      "roc_auc": 0.8504,
+      "pr_auc": 0.901,
+      "f1": 0.8015,
+      "precision": 0.8157,
+      "recall": 0.7879
+    }
+  },
+  "top_churn_drivers": [
+    {
+      "feature": "recency_at_cutoff",
+      "importance_auc_drop": 0.2202
+    },
+    {
+      "feature": "order_frequency_per_90d",
+      "importance_auc_drop": 0.0268
+    },
+    {
+      "feature": "hist_orders",
+      "importance_auc_drop": 0.0161
+    },
+    {
+      "feature": "total_attempts",
+      "importance_auc_drop": 0.0156
+    },
+    {
+      "feature": "tenure_days",
+      "importance_auc_drop": 0.013
+    },
+    {
+      "feature": "hist_revenue",
+      "importance_auc_drop": 0.0054
+    },
+    {
+      "feature": "avg_order_value",
+      "importance_auc_drop": 0.0048
+    },
+    {
+      "feature": "tier",
+      "importance_auc_drop": 0.0034
+    }
+  ]
+}
